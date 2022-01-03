@@ -3,6 +3,7 @@
 PySDL2-Engine is not affiliated with pysdl2 library other than we simply make use of it.
 * So if you have questions regarding this engine don't bother them.
 * If you have question regarding pysdl2 they should be directed to them.
+* Python 3.10.1 or above is required
 
 PySDL2-Engine is Object Orientated and state based.
 This game engine is a port of my own C++ engine.
@@ -15,8 +16,8 @@ There are a number of functions that belong to the Game class that reside out si
 * render() is located in [_render.py](https://github.com/hayesgr/PySDL2-Engine/blob/main/_render.py)
 * cleanup() is located in [_cleanup.py](https://github.com/hayesgr/PySDL2-Engine/blob/main/_cleanup.py)
 
-By state based we mean the primary game class stores a state value. That is used to determine what code is ran.
-In C++ we would use a switch. In python I used a library in place of the switch because of its performance.
+By state based I mean the primary game class stores a state value. That is used to determine what code is ran.
+We are making use of pythons match case so python 3.10.1 or above is required to make use of this engine.
 
 I've also included a Keyboard handler, mouse handler, timer class, and asset manager.
 
